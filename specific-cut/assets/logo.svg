@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 220" width="800" height="220" role="img" aria-labelledby="sc-title sc-desc">
+  <title id="sc-title">SpecificCut</title>
+  <desc id="sc-desc">Surgical YouTube clip extraction for AI agents: a film frame sliced by a razor through a waveform.</desc>
+
+  <!-- dark-mode container -->
+  <rect x="0" y="0" width="800" height="220" rx="24" fill="#0D1117"/>
+  <rect x="1" y="1" width="798" height="218" rx="23" fill="none" stroke="#21262D" stroke-width="2"/>
+
+  <defs>
+    <linearGradient id="sc-cut-glow" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF3B30" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FF3B30" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- film-frame emblem -->
+  <g>
+    <rect x="66" y="38" width="98" height="144" rx="10" fill="none" stroke="#00E5FF" stroke-width="3"/>
+    <!-- sprocket holes -->
+    <g fill="#00E5FF" opacity="0.55">
+      <rect x="76" y="52" width="10" height="7" rx="2"/>
+      <rect x="76" y="78" width="10" height="7" rx="2"/>
+      <rect x="76" y="104" width="10" height="7" rx="2"/>
+      <rect x="76" y="130" width="10" height="7" rx="2"/>
+      <rect x="144" y="52" width="10" height="7" rx="2"/>
+      <rect x="144" y="78" width="10" height="7" rx="2"/>
+      <rect x="144" y="104" width="10" height="7" rx="2"/>
+      <rect x="144" y="130" width="10" height="7" rx="2"/>
+    </g>
+    <!-- waveform inside the frame -->
+    <g fill="#00E5FF">
+      <rect x="96"  y="101" width="9" height="18" rx="2.5"/>
+      <rect x="109" y="93"  width="9" height="34" rx="2.5"/>
+      <rect x="122" y="97"  width="9" height="26" rx="2.5"/>
+      <rect x="135" y="89"  width="9" height="42" rx="2.5"/>
+    </g>
+    <!-- razor cut: glow plane + slash through the waveform -->
+    <polygon points="58,168 190,58 190,168" fill="url(#sc-cut-glow)"/>
+    <line x1="62" y1="160" x2="184" y2="56" stroke="#FF3B30" stroke-width="6" stroke-linecap="round"/>
+    <line x1="70" y1="171" x2="192" y2="67" stroke="#FF3B30" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="212" y="122" fill="#FFFFFF" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.5">Specific<tspan fill="#00E5FF">Cut</tspan></text>
+  <line x1="214" y1="138" x2="610" y2="138" stroke="#21262D" stroke-width="2"/>
+  <text x="214" y="168" fill="#8B949E" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" letter-spacing="0.4">Surgical YouTube Clip Extraction for AI Agents</text>
+</svg>

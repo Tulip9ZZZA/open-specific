@@ -1,0 +1,5 @@
+interface:
+  display_name: "SpecificCut"
+  short_description: "Extract surgical, high-bitrate YouTube clips with near-zero tokens"
+policy:
+  allow_implicit_invocation: true
